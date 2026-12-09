@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Add New Book | BookNest</title>
+
+    <link rel="stylesheet" href="add-book.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">
+            📚 BookNest
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="books.html">Books</a>
+            <a href="admin.html">Admin Dashboard</a>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <div class="page-heading">
+            <h1>Add New Book</h1>
+            <p>Enter the book information to add it to the library.</p>
+        </div>
+
+        <div class="form-card">
+
+            <form id="addBookForm">
+
+                <div class="form-group">
+                    <label for="bookTitle">Book Title</label>
+                    <input type="text" id="bookTitle"
+                        placeholder="Enter book title" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="author">Author Name</label>
+                    <input type="text" id="author"
+                        placeholder="Enter author name" required>
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="bookId">Book ID</label>
+                        <input type="text" id="bookId"
+                            placeholder="Example: BK009" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="isbn">ISBN</label>
+                        <input type="text" id="isbn"
+                            placeholder="Enter ISBN" required>
+                    </div>
+
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="category">Category</label>
+                        <select id="category" required>
+                            <option value="">Select Category</option>
+                            <option>Technology</option>
+                            <option>Programming</option>
+                            <option>Fiction</option>
+                            <option>Science</option>
+                            <option>Business</option>
+                            <option>Self Development</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="publisher">Publisher</label>
+                        <input type="text" id="publisher"
+                            placeholder="Enter publisher">
+                    </div>
+
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="quantity">Total Quantity</label>
+                        <input type="number" id="quantity"
+                            min="1" placeholder="Enter quantity" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="available">Available Copies</label>
+                        <input type="number" id="available"
+                            min="0" placeholder="Available copies" required>
+                    </div>
+
+                </div>
+
+                <div class="form-group">
+                    <label for="image">Book Image URL</label>
+                    <input type="url" id="image"
+                        placeholder="Enter image URL">
+                </div>
+
+                <div class="form-group">
+                    <label for="description">Book Description</label>
+                    <textarea id="description" rows="5"
+                        placeholder="Enter book description"></textarea>
+                </div>
+
+                <div class="form-buttons">
+                    <a href="admin.html" class="cancel-btn">Cancel</a>
+                    <button type="submit" class="submit-btn">
+                        Add Book
+                    </button>
+                </div>
+
+            </form>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>© 2026 BookNest Library Management System</p>
+    </footer>
+<script src="add-book.js"></script>
+</body>
+</html>

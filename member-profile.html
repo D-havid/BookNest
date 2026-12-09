@@ -1,0 +1,244 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Member Profile | BookNest</title>
+
+    <link rel="stylesheet" href="member-profile.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">📚 BookNest</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="books.html">Books</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="login.html">Logout</a>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <!-- Page Heading -->
+        <div class="page-heading">
+            <h1>My Profile</h1>
+            <p>Manage your personal information and library account.</p>
+        </div>
+
+        <!-- Profile Overview -->
+        <section class="profile-card">
+
+            <div class="profile-left">
+                <div class="profile-avatar">D</div>
+
+                <div>
+                    <h2>Dhavid Kallem</h2>
+                    <p>Library Member</p>
+                    <span class="member-status">Active Member</span>
+                </div>
+            </div>
+
+            <div class="member-id">
+                <p>Member ID</p>
+                <h3>MEM001</h3>
+            </div>
+
+        </section>
+
+        <!-- Profile Content -->
+        <div class="profile-layout">
+
+            <!-- Personal Information -->
+            <section class="content-card">
+
+                <div class="section-heading">
+                    <h2>Personal Information</h2>
+                    <button class="edit-btn">Edit Profile</button>
+                </div>
+
+                <div class="details-grid">
+
+                    <div class="detail">
+                        <label>Full Name</label>
+                        <p>Dhavid Kallem</p>
+                    </div>
+
+                    <div class="detail">
+                        <label>Email Address</label>
+                        <p>dhavid@example.com</p>
+                    </div>
+
+                    <div class="detail">
+                        <label>Phone Number</label>
+                        <p>+91 9876543210</p>
+                    </div>
+
+                    <div class="detail">
+                        <label>Date of Birth</label>
+                        <p>01 January 2003</p>
+                    </div>
+
+                    <div class="detail">
+                        <label>Gender</label>
+                        <p>Not specified</p>
+                    </div>
+
+                    <div class="detail">
+                        <label>Address</label>
+                        <p>Hyderabad, Telangana</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Membership Information -->
+            <section class="content-card">
+
+                <h2>Membership Information</h2>
+
+                <div class="membership-details">
+
+                    <div class="detail">
+                        <label>Membership ID</label>
+                        <p>MEM001</p>
+                    </div>
+
+                    <div class="detail">
+                        <label>Membership Type</label>
+                        <p>Student</p>
+                    </div>
+
+                    <div class="detail">
+                        <label>Joining Date</label>
+                        <p>01 September 2026</p>
+                    </div>
+
+                    <div class="detail">
+                        <label>Membership Status</label>
+                        <p class="active-text">Active</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+        <!-- Borrowed Books -->
+        <section class="content-card">
+
+            <h2>My Borrowed Books</h2>
+            <p class="description">Books currently borrowed from the library.</p>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Book Name</th>
+                            <th>Author</th>
+                            <th>Issue Date</th>
+                            <th>Due Date</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Clean Code</td>
+                            <td>Robert C. Martin</td>
+                            <td>01 Nov 2026</td>
+                            <td>08 Nov 2026</td>
+                            <td><span class="status borrowed">Borrowed</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>Java Programming</td>
+                            <td>James Gosling</td>
+                            <td>03 Nov 2026</td>
+                            <td>10 Nov 2026</td>
+                            <td><span class="status borrowed">Borrowed</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+        <!-- Reservation History -->
+        <section class="content-card">
+
+            <h2>My Reservations</h2>
+            <p class="description">Track your reserved books.</p>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Book Name</th>
+                            <th>Reservation Date</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Data Structures</td>
+                            <td>05 Nov 2026</td>
+                            <td><span class="status waiting">Waiting</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>Python Basics</td>
+                            <td>02 Nov 2026</td>
+                            <td><span class="status approved">Approved</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+        <!-- Account Activity -->
+        <section class="content-card">
+
+            <h2>Account Activity</h2>
+
+            <div class="activity">
+                <span class="activity-icon">📖</span>
+                <div>
+                    <h4>Book Borrowed</h4>
+                    <p>Clean Code was borrowed successfully.</p>
+                    <small>01 November 2026</small>
+                </div>
+            </div>
+
+            <div class="activity">
+                <span class="activity-icon">🔖</span>
+                <div>
+                    <h4>Book Reserved</h4>
+                    <p>Data Structures reservation submitted.</p>
+                    <small>05 November 2026</small>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <h3>📚 BookNest</h3>
+        <p>Your knowledge journey starts here.</p>
+        <p>© 2026 BookNest. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

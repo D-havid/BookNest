@@ -1,0 +1,271 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Librarian Dashboard | BookNest</title>
+    <link rel="stylesheet" href="librarian.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2>📚 BookNest</h2>
+        <p class="role">Librarian Panel</p>
+
+        <nav>
+            <a href="#dashboard" class="active">Dashboard</a>
+            <a href="#issue">Issue Books</a>
+            <a href="#returns">Return Books</a>
+            <a href="#reservations">Reservations</a>
+            <a href="#members">Members</a>
+            <a href="books.html">Book Catalogue</a>
+            <a href="index.html">Home</a>
+        </nav>
+
+        <a href="login.html" class="logout">Logout</a>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main" id="dashboard">
+
+        <!-- Header -->
+        <header class="topbar">
+            <div>
+                <h1>Librarian Dashboard</h1>
+                <p>Manage daily library activities</p>
+            </div>
+
+            <div class="profile">
+                <div class="avatar">L</div>
+                <div>
+                    <h4>Librarian</h4>
+                    <small>Library Staff</small>
+                </div>
+            </div>
+        </header>
+
+        <!-- Welcome -->
+        <section class="welcome">
+            <h2>Welcome Back, Librarian!</h2>
+            <p>Here's what's happening in your library today.</p>
+        </section>
+
+        <!-- Statistics -->
+        <section class="stats">
+
+            <div class="stat-card">
+                <span>📚</span>
+                <h3>1,250</h3>
+                <p>Total Books</p>
+            </div>
+
+            <div class="stat-card">
+                <span>📖</span>
+                <h3>35</h3>
+                <p>Issued Today</p>
+            </div>
+
+            <div class="stat-card">
+                <span>⏳</span>
+                <h3>18</h3>
+                <p>Pending Returns</p>
+            </div>
+
+            <div class="stat-card">
+                <span>👥</span>
+                <h3>420</h3>
+                <p>Active Members</p>
+            </div>
+
+        </section>
+
+        <!-- Issue Book -->
+        <section class="content-card" id="issue">
+            <h2>Issue a Book</h2>
+            <p class="description">Enter member and book details to issue a book.</p>
+
+            <form class="issue-form">
+
+                <div class="form-group">
+                    <label>Member ID</label>
+                    <input type="text" placeholder="Enter Member ID">
+                </div>
+
+                <div class="form-group">
+                    <label>Book ID</label>
+                    <input type="text" placeholder="Enter Book ID">
+                </div>
+
+                <div class="form-group">
+                    <label>Issue Date</label>
+                    <input type="date">
+                </div>
+
+                <div class="form-group">
+                    <label>Due Date</label>
+                    <input type="date">
+                </div>
+
+                <button type="button">Issue Book</button>
+
+            </form>
+        </section>
+
+        <!-- Return Books -->
+        <section class="content-card" id="returns">
+            <h2>Pending Book Returns</h2>
+            <p class="description">Check books that members need to return.</p>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Member Name</th>
+                            <th>Book Name</th>
+                            <th>Issue Date</th>
+                            <th>Due Date</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Rahul</td>
+                            <td>Java Programming</td>
+                            <td>01 Nov 2026</td>
+                            <td>08 Nov 2026</td>
+                            <td><span class="status pending">Pending</span></td>
+                            <td><button class="small-btn">Return</button></td>
+                        </tr>
+
+                        <tr>
+                            <td>Priya</td>
+                            <td>Python Basics</td>
+                            <td>02 Nov 2026</td>
+                            <td>09 Nov 2026</td>
+                            <td><span class="status pending">Pending</span></td>
+                            <td><button class="small-btn">Return</button></td>
+                        </tr>
+
+                        <tr>
+                            <td>Arjun</td>
+                            <td>Web Development</td>
+                            <td>03 Nov 2026</td>
+                            <td>10 Nov 2026</td>
+                            <td><span class="status overdue">Overdue</span></td>
+                            <td><button class="small-btn">Return</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Reservations -->
+        <section class="content-card" id="reservations">
+            <h2>Book Reservations</h2>
+            <p class="description">Manage member book reservation requests.</p>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Member</th>
+                            <th>Book Name</th>
+                            <th>Request Date</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Sneha</td>
+                            <td>Clean Code</td>
+                            <td>05 Nov 2026</td>
+                            <td><span class="status pending">Waiting</span></td>
+                            <td>
+                                <button class="small-btn">Approve</button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Vikram</td>
+                            <td>Data Structures</td>
+                            <td>06 Nov 2026</td>
+                            <td><span class="status pending">Waiting</span></td>
+                            <td>
+                                <button class="small-btn">Approve</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Member Search -->
+        <section class="content-card" id="members">
+            <h2>Member Lookup</h2>
+            <p class="description">Search for library members using their ID or name.</p>
+
+            <div class="search-box">
+                <input type="text" placeholder="Enter member name or ID">
+                <button type="button">Search Member</button>
+            </div>
+        </section>
+
+        <!-- Recent Transactions -->
+        <section class="content-card">
+            <h2>Recent Transactions</h2>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Member</th>
+                            <th>Book</th>
+                            <th>Activity</th>
+                            <th>Date</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Rahul</td>
+                            <td>Java Programming</td>
+                            <td>Book Issued</td>
+                            <td>06 Nov 2026</td>
+                        </tr>
+
+                        <tr>
+                            <td>Priya</td>
+                            <td>Python Basics</td>
+                            <td>Book Returned</td>
+                            <td>05 Nov 2026</td>
+                        </tr>
+
+                        <tr>
+                            <td>Sneha</td>
+                            <td>Clean Code</td>
+                            <td>Book Reserved</td>
+                            <td>05 Nov 2026</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>© 2026 BookNest. All Rights Reserved.</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>

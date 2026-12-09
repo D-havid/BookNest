@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookNest - Library Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                <span>📚</span>
+                <h2>BookNest</h2>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+               <li><a href="books.html">Books</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+
+            <div class="nav-buttons">
+            <a href="login.html" class="login-btn">Login</a>
+            <a href="register.html" class="register-btn">Register</a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <p class="small-heading">WELCOME TO BOOKNEST</p>
+
+            <h1>
+                Discover Your Next
+                <span>Favorite Book</span>
+            </h1>
+
+            <p class="hero-description">
+                Explore thousands of books, discover new knowledge
+                and enjoy a better reading experience.
+            </p>
+
+            <a href="#books" class="explore-btn">Explore Books</a>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=700"
+                 alt="Library books">
+        </div>
+
+    </section>
+
+
+    <!-- Search Books Section -->
+    <section class="search-section" id="books">
+
+        <div class="section-heading">
+            <h2>Find Your Favorite Book</h2>
+            <p>Search books by title, author or category.</p>
+        </div>
+
+        <div class="search-box">
+            <input
+                type="text"
+                placeholder="Search by book name or author..."
+            >
+
+            <button type="button">Search</button>
+        </div>
+
+    </section>
+
+
+    <!-- Categories Section -->
+    <section class="categories" id="categories">
+
+        <div class="section-heading">
+            <h2>Explore Categories</h2>
+            <p>Choose your favorite category and start reading.</p>
+        </div>
+
+        <div class="category-container">
+
+            <div class="category-card">
+                <span>💻</span>
+                <h3>Technology</h3>
+            </div>
+
+            <div class="category-card">
+                <span>📖</span>
+                <h3>Education</h3>
+            </div>
+
+            <div class="category-card">
+                <span>🔬</span>
+                <h3>Science</h3>
+            </div>
+
+            <div class="category-card">
+                <span>📚</span>
+                <h3>History</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Featured Books Section -->
+    <section class="featured-books">
+
+        <div class="section-heading">
+            <h2>Featured Books</h2>
+            <p>Explore some popular books from our collection.</p>
+        </div>
+
+        <div class="book-container">
+
+            <div class="book-card">
+                <img src="https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=400"
+                     alt="Book cover">
+
+                <div class="book-info">
+                    <h3>Atomic Habits</h3>
+                    <p>James Clear</p>
+                    <span class="available">Available</span>
+                </div>
+            </div>
+
+
+            <div class="book-card">
+                <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=400"
+                     alt="Book cover">
+
+                <div class="book-info">
+                    <h3>Rich Dad Poor Dad</h3>
+                    <p>Robert Kiyosaki</p>
+                    <span class="available">Available</span>
+                </div>
+            </div>
+
+
+            <div class="book-card">
+                <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=400"
+                     alt="Book cover">
+
+                <div class="book-info">
+                    <h3>Deep Work</h3>
+                    <p>Cal Newport</p>
+                    <span class="unavailable">Borrowed</span>
+                </div>
+            </div>
+
+
+            <div class="book-card">
+                <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=400"
+                     alt="Book cover">
+
+                <div class="book-info">
+                    <h3>The Alchemist</h3>
+                    <p>Paulo Coelho</p>
+                    <span class="available">Available</span>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section class="about" id="about">
+
+        <div class="about-content">
+            <h2>About BookNest</h2>
+
+            <p>
+                BookNest is a digital library management platform
+                designed to make book searching and library management
+                simple and convenient. Members can explore books,
+                check availability and manage their borrowing activities.
+            </p>
+
+            <a href="#home" class="explore-btn">Learn More</a>
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="footer-content">
+            <h2>📚 BookNest</h2>
+
+            <p>Your reading journey starts here.</p>
+
+            <p class="copyright">
+                © 2026 BookNest. All Rights Reserved.
+            </p>
+        </div>
+
+    </footer>
+
+</body>
+</html>

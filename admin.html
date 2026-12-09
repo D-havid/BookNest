@@ -1,0 +1,507 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BookNest - Admin Dashboard</title>
+
+    <link rel="stylesheet" href="admin.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <span>📚</span>
+            <h2>BookNest</h2>
+        </div>
+
+        <div class="admin-profile">
+            <div class="profile-icon">AD</div>
+            <h3>Administrator</h3>
+            <p>Admin Account</p>
+        </div>
+
+        <ul class="sidebar-links">
+
+            <li>
+                <a href="admin.html" class="active">
+                    <span>🏠</span> Dashboard
+                </a>
+            </li>
+
+            <li>
+                <a href="#books">
+                    <span>📚</span> Manage Books
+                </a>
+            </li>
+
+            <li>
+                <a href="#members">
+                    <span>👥</span> Manage Members
+                </a>
+            </li>
+
+            <li>
+                <a href="#librarians">
+                    <span>👨‍💼</span> Manage Librarians
+                </a>
+            </li>
+
+            <li>
+                <a href="#transactions">
+                    <span>📖</span> Transactions
+                </a>
+            </li>
+
+            <li>
+                <a href="#reports">
+                    <span>📊</span> Reports
+                </a>
+            </li>
+
+            <li>
+                <a href="#settings">
+                    <span>⚙️</span> Settings
+                </a>
+            </li>
+
+        </ul>
+
+        <div class="logout">
+            <a href="index.html">↪ Logout</a>
+        </div>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Topbar -->
+        <header class="topbar">
+
+            <div>
+                <h2>Admin Dashboard</h2>
+                <p>Manage your library from one place.</p>
+            </div>
+
+            <div class="topbar-right">
+                <span>🔔</span>
+                <div class="profile-icon small">AD</div>
+            </div>
+
+        </header>
+
+
+        <!-- Welcome Section -->
+        <section class="welcome">
+
+            <div>
+                <h1>Welcome, Admin! 👋</h1>
+                <p>Here's your library overview.</p>
+            </div>
+
+           <a href="add-book.html" class="add-btn">+ Add New Book</a>
+
+        </section>
+
+
+        <!-- Statistics -->
+        <section class="stats-container">
+
+            <div class="stat-card">
+                <div class="stat-icon purple">📚</div>
+                <div>
+                    <p>Total Books</p>
+                   <h2 id="totalBooks">0</h2>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon green">👥</div>
+                <div>
+                    <p>Total Members</p>
+                    <h2>350</h2>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon orange">📖</div>
+                <div>
+                    <p>Issued Books</p>
+                    <h2>180</h2>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon blue">👨‍💼</div>
+                <div>
+                    <p>Librarians</p>
+                    <h2>12</h2>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- Quick Actions -->
+        <section class="content-card">
+
+            <div class="section-heading">
+                <h2>Quick Actions</h2>
+                <p>Manage important library activities.</p>
+            </div>
+
+            <div class="quick-actions">
+
+               <a href="add-book.html" class="action-card">
+                    <span>➕</span>
+                    <h3>Add Book</h3>
+                    <p>Add a new book to the library.</p>
+                </a>
+
+                <a href="#members" class="action-card">
+                    <span>👥</span>
+                    <h3>Manage Members</h3>
+                    <p>View and manage member accounts.</p>
+                </a>
+
+                <a href="#librarians" class="action-card">
+                    <span>👨‍💼</span>
+                    <h3>Manage Staff</h3>
+                    <p>Manage librarian accounts.</p>
+                </a>
+
+                <a href="#transactions" class="action-card">
+                    <span>📋</span>
+                    <h3>Transactions</h3>
+                    <p>Track book issue and return records.</p>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- Manage Books -->
+        <section class="content-card" id="books">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Manage Books</h2>
+                    <p>View and manage library books.</p>
+                </div>
+
+                <a href="add-book.html" class="add-btn">+ Add Book</a>
+            </div>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Book ID</th>
+                            <th>Book Name</th>
+                            <th>Author</th>
+                            <th>Category</th>
+                            <th>Quantity</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tbody id="bookTableBody">
+    <tr>
+        <td colspan="6">Loading books...</td>
+    </tr>
+</tbody>
+
+                        <tr>
+                            <td>BK001</td>
+                            <td>Atomic Habits</td>
+                            <td>James Clear</td>
+                            <td>Self Development</td>
+                            <td>15</td>
+                            <td>
+                                <button class="edit-btn">Edit</button>
+                                <button class="delete-btn">Delete</button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>BK002</td>
+                            <td>Rich Dad Poor Dad</td>
+                            <td>Robert Kiyosaki</td>
+                            <td>Finance</td>
+                            <td>10</td>
+                            <td>
+                                <button class="edit-btn">Edit</button>
+                                <button class="delete-btn">Delete</button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>BK003</td>
+                            <td>Deep Work</td>
+                            <td>Cal Newport</td>
+                            <td>Productivity</td>
+                            <td>8</td>
+                            <td>
+                                <button class="edit-btn">Edit</button>
+                                <button class="delete-btn">Delete</button>
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- Manage Members -->
+        <section class="content-card" id="members">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Manage Members</h2>
+                    <p>Library member information.</p>
+                </div>
+            </div>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Member ID</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Membership</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>MB001</td>
+                            <td>Rahul</td>
+                            <td>rahul@gmail.com</td>
+                            <td>Student</td>
+                            <td><span class="active-status">Active</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>MB002</td>
+                            <td>Priya</td>
+                            <td>priya@gmail.com</td>
+                            <td>Faculty</td>
+                            <td><span class="active-status">Active</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>MB003</td>
+                            <td>Arjun</td>
+                            <td>arjun@gmail.com</td>
+                            <td>Student</td>
+                            <td><span class="inactive-status">Inactive</span></td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- Manage Librarians -->
+        <section class="content-card" id="librarians">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Manage Librarians</h2>
+                    <p>Manage your library staff.</p>
+                </div>
+
+                <button type="button" class="add-btn">+ Add Librarian</button>
+            </div>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Staff ID</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Role</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>LB001</td>
+                            <td>Ramesh</td>
+                            <td>ramesh@gmail.com</td>
+                            <td>Librarian</td>
+                            <td><span class="active-status">Active</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>LB002</td>
+                            <td>Sneha</td>
+                            <td>sneha@gmail.com</td>
+                            <td>Librarian</td>
+                            <td><span class="active-status">Active</span></td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- Transactions -->
+        <section class="content-card" id="transactions">
+
+            <div class="section-heading">
+                <h2>Recent Transactions</h2>
+                <p>Recent book issue and return activity.</p>
+            </div>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Transaction ID</th>
+                            <th>Member</th>
+                            <th>Book Name</th>
+                            <th>Issue Date</th>
+                            <th>Return Date</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>TR001</td>
+                            <td>Rahul</td>
+                            <td>Atomic Habits</td>
+                            <td>01 Nov 2026</td>
+                            <td>15 Nov 2026</td>
+                            <td><span class="active-status">Issued</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>TR002</td>
+                            <td>Priya</td>
+                            <td>Deep Work</td>
+                            <td>25 Oct 2026</td>
+                            <td>05 Nov 2026</td>
+                            <td><span class="returned-status">Returned</span></td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- Reports -->
+        <section class="content-card" id="reports">
+
+            <div class="section-heading">
+                <h2>Library Reports</h2>
+                <p>Overview of library activity.</p>
+            </div>
+
+            <div class="report-container">
+
+                <div class="report-card">
+                    <h3>180</h3>
+                    <p>Books Issued</p>
+                </div>
+
+                <div class="report-card">
+                    <h3>75</h3>
+                    <p>Books Returned</p>
+                </div>
+
+                <div class="report-card">
+                    <h3>25</h3>
+                    <p>Pending Reservations</p>
+                </div>
+
+                <div class="report-card">
+                    <h3>₹2,500</h3>
+                    <p>Collected Fines</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Settings -->
+        <section class="content-card" id="settings">
+
+            <div class="section-heading">
+                <h2>Library Settings</h2>
+            </div>
+
+            <div class="settings-item">
+                <div>
+                    <h3>Library Name</h3>
+                    <p>BookNest Library</p>
+                </div>
+                <button type="button" class="edit-btn">Edit</button>
+            </div>
+
+            <div class="settings-item">
+                <div>
+                    <h3>Default Borrowing Period</h3>
+                    <p>14 Days</p>
+                </div>
+                <button type="button" class="edit-btn">Edit</button>
+            </div>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer>
+            <p>© 2026 BookNest. All Rights Reserved.</p>
+        </footer>
+
+    </main>
+<script src="admin.js"></script>
+</body>
+</html>

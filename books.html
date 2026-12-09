@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BookNest - Book Catalogue</title>
+
+    <link rel="stylesheet" href="books.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                <span>📚</span>
+                <h2>BookNest</h2>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="books.html" class="active">Books</a></li>
+                <li><a href="index.html#categories">Categories</a></li>
+                <li><a href="index.html#about">About</a></li>
+            </ul>
+
+            <div class="nav-buttons">
+                <a href="login.html" class="login-btn">Login</a>
+                <a href="register.html" class="register-btn">Register</a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- Page Heading -->
+    <section class="page-heading">
+
+        <h1>Explore Our Book Collection</h1>
+
+        <p>
+            Discover books, explore new topics and find your
+            next favorite read.
+        </p>
+
+    </section>
+
+
+    <!-- Search and Filter Section -->
+    <section class="filter-section">
+
+        <div class="search-container">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search by book title or author..."
+            >
+
+            <button type="button" id="searchBtn">Search</button>
+
+        </div>
+
+
+        <div class="filters">
+
+            <div class="filter-group">
+
+                <label>Category</label>
+
+                <select id="categoryFilter">
+                    <option value="">All Categories</option>
+                    <option>Technology</option>
+                    <option>Programming</option>
+                    <option>Fiction</option>
+                    <option>Science</option>
+                    <option>Business</option>
+                    <option>Self Development</option>
+                </select>
+
+            </div>
+
+
+            <div class="filter-group">
+
+                <label>Availability</label>
+
+                <select id="availabilityFilter">
+                    <option value="">All Books</option>
+                    <option value="available">Available</option>
+                    <option value="borrowed">Borrowed</option>
+                </select>
+
+            </div>
+
+
+            <div class="filter-group">
+
+                <label>Sort By</label>
+
+                <select id="sortFilter">
+                    <option value="recent">Recently Added</option>
+                    <option value="title">Book Name</option>
+                    <option value="author">Author Name</option>
+                </select>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Books Section -->
+    <section class="catalogue-section">
+
+        <div class="catalogue-heading">
+
+            <div>
+                <h2>All Books</h2>
+                <p>Explore our available book collection.</p>
+            </div>
+
+            <span id="bookCount">Loading books...</span>
+
+        </div>
+
+
+        <!-- MongoDB Books Display Here -->
+        <div class="book-grid" id="bookContainer">
+
+            <p>Loading books...</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <h2>📚 BookNest</h2>
+
+        <p>Your reading journey starts here.</p>
+
+        <p>© 2026 BookNest. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="books.js"></script>
+
+</body>
+
+</html>

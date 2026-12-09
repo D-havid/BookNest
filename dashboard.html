@@ -1,0 +1,320 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BookNest - Member Dashboard</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <span>📚</span>
+            <h2>BookNest</h2>
+        </div>
+
+        <!-- Profile -->
+        <div class="profile">
+            <div class="profile-icon">KD</div>
+            <h3>Kallem Dhavid</h3>
+            <p>Library Member</p>
+        </div>
+
+        <!-- Sidebar Links -->
+        <ul class="sidebar-links">
+
+            <li>
+                <a href="dashboard.html" class="active">
+                    <span>🏠</span> Dashboard
+                </a>
+            </li>
+
+            <li>
+                <a href="books.html">
+                    <span>📚</span> Browse Books
+                </a>
+            </li>
+
+            <li>
+                <a href="#borrowed">
+                    <span>📖</span> My Borrowed Books
+                </a>
+            </li>
+
+            <li>
+                <a href="my-reservations.html">
+                    <span>📝</span> My Reservations
+                </a>
+            </li>
+
+            <li>
+                <a href="#fines">
+                    <span>💰</span> Fine Details
+                </a>
+            </li>
+
+            <li>
+                <a href="#profile">
+                    <span>👤</span> My Profile
+                </a>
+            </li>
+
+        </ul>
+
+        <!-- Logout -->
+        <div class="logout">
+            <a href="index.html">↪ Logout</a>
+        </div>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Top Navigation -->
+        <header class="topbar">
+
+            <div>
+                <h2>Member Dashboard</h2>
+                <p>Welcome back! Manage your library activities.</p>
+            </div>
+
+            <div class="topbar-profile">
+                <span>🔔</span>
+                <div class="profile-icon small">KD</div>
+            </div>
+
+        </header>
+
+
+        <!-- Welcome Section -->
+        <section class="welcome-section">
+
+            <div>
+                <h1>Hello, Dhavid! 👋</h1>
+                <p>Here's an overview of your library account.</p>
+            </div>
+
+            <a href="books.html" class="browse-btn">
+                + Browse Books
+            </a>
+
+        </section>
+
+
+        <!-- Statistics Cards -->
+        <section class="stats-container">
+
+            <div class="stat-card">
+                <div class="stat-icon purple">📚</div>
+                <div>
+                    <p>Borrowed Books</p>
+                    <h2>04</h2>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon green">📖</div>
+                <div>
+                    <p>Returned Books</p>
+                    <h2>12</h2>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon orange">⏰</div>
+                <div>
+                    <p>Due Soon</p>
+                    <h2>02</h2>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon red">💰</div>
+                <div>
+                    <p>Pending Fine</p>
+                    <h2>₹50</h2>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- Borrowed Books -->
+        <section class="content-card" id="borrowed">
+
+            <div class="card-heading">
+
+                <div>
+                    <h2>My Borrowed Books</h2>
+                    <p>Check your currently borrowed books.</p>
+                </div>
+
+                <a href="books.html">View All</a>
+
+            </div>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Book Name</th>
+                            <th>Author</th>
+                            <th>Borrow Date</th>
+                            <th>Due Date</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Atomic Habits</td>
+                            <td>James Clear</td>
+                            <td>01 Nov 2026</td>
+                            <td>15 Nov 2026</td>
+                            <td>
+                                <span class="status active-status">Active</span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Deep Work</td>
+                            <td>Cal Newport</td>
+                            <td>28 Oct 2026</td>
+                            <td>10 Nov 2026</td>
+                            <td>
+                                <span class="status due-status">Due Soon</span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Rich Dad Poor Dad</td>
+                            <td>Robert Kiyosaki</td>
+                            <td>25 Oct 2026</td>
+                            <td>08 Nov 2026</td>
+                            <td>
+                                <span class="status due-status">Due Soon</span>
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- Bottom Sections -->
+        <section class="bottom-container">
+
+            <!-- Reservations -->
+            <div class="content-card" id="reservations">
+
+                <div class="card-heading">
+                    <h2>My Reservations</h2>
+                </div>
+
+                <div class="reservation-item">
+
+                    <div class="reservation-icon">📝</div>
+
+                    <div>
+                        <h3>Book Reservations</h3>
+                        <p>View all your reserved books and check their current status.</p>
+                    </div>
+
+                </div>
+
+                <a href="my-reservations.html" class="reservation-btn">
+                    View All Reservations →
+                </a>
+
+            </div>
+
+
+            <!-- Fine Details -->
+            <div class="content-card" id="fines">
+
+                <div class="card-heading">
+                    <h2>Fine Details</h2>
+                </div>
+
+                <div class="fine-details">
+
+                    <p>Total Pending Fine</p>
+
+                    <h1>₹50</h1>
+
+                    <span>1 overdue book</span>
+
+                    <button type="button">View Fine Details</button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Profile Section -->
+        <section class="content-card profile-section" id="profile">
+
+            <div class="card-heading">
+                <h2>My Profile</h2>
+            </div>
+
+            <div class="profile-details">
+
+                <div>
+                    <label>Full Name</label>
+                    <p>Kallem Dhavid</p>
+                </div>
+
+                <div>
+                    <label>Email Address</label>
+                    <p>dhavidkallem7@gmail.com</p>
+                </div>
+
+                <div>
+                    <label>Membership Type</label>
+                    <p>Student Member</p>
+                </div>
+
+                <div>
+                    <label>Member Status</label>
+                    <p class="member-active">Active</p>
+                </div>
+
+                <a href="member-profile.html">My Profile →</a>
+
+            </div>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer>
+            <p>© 2026 BookNest. All Rights Reserved.</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
