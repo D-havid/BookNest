@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Manage Reservations | BookNest</title>
+
+    <link rel="stylesheet" href="librarian-reservations.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+
+        <div class="logo">
+            📚 BookNest
+        </div>
+
+        <nav>
+
+            <a href="index.html">Home</a>
+
+            <a href="librarian.html">Librarian Dashboard</a>
+
+            <a href="books.html">Books</a>
+
+            <a href="login.html">Logout</a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Page Header -->
+    <section class="page-header">
+
+        <h1>Manage Reservations</h1>
+
+        <p>Review and manage member book reservation requests.</p>
+
+    </section>
+
+
+    <!-- Main Container -->
+    <main class="container">
+
+
+        <!-- Summary Cards -->
+        <section class="summary-container">
+
+            <div class="summary-card">
+
+                <h3>Total Reservations</h3>
+
+                <h2 id="totalReservations">0</h2>
+
+            </div>
+
+
+            <div class="summary-card pending-card">
+
+                <h3>Pending Requests</h3>
+
+                <h2 id="pendingReservations">0</h2>
+
+            </div>
+
+
+            <div class="summary-card approved-card">
+
+                <h3>Approved</h3>
+
+                <h2 id="approvedReservations">0</h2>
+
+            </div>
+
+
+            <div class="summary-card rejected-card">
+
+                <h3>Rejected</h3>
+
+                <h2 id="rejectedReservations">0</h2>
+
+            </div>
+
+        </section>
+
+
+        <!-- Reservation Table -->
+        <section class="reservation-section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <h2>Reservation Requests</h2>
+
+                    <p>View and update member reservation requests.</p>
+
+                </div>
+
+                <button
+                    type="button"
+                    class="refresh-btn"
+                    id="refreshBtn">
+
+                    ↻ Refresh
+
+                </button>
+
+            </div>
+
+
+            <!-- Filter -->
+            <div class="filter-container">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search book or member name..."
+                >
+
+                <select id="statusFilter">
+
+                    <option value="all">All Reservations</option>
+
+                    <option value="Pending">Pending</option>
+
+                    <option value="Approved">Approved</option>
+
+                    <option value="Rejected">Rejected</option>
+
+                </select>
+
+            </div>
+
+
+            <!-- Table -->
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Book Details</th>
+
+                            <th>Member Details</th>
+
+                            <th>Reservation Date</th>
+
+                            <th>Status</th>
+
+                            <th>Action</th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="reservationTableBody">
+
+                        <tr>
+
+                            <td colspan="5">
+
+                                Loading reservations...
+
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- Back Button -->
+        <div class="back-section">
+
+            <a href="librarian.html" class="back-btn">
+
+                ← Back to Librarian Dashboard
+
+            </a>
+
+        </div>
+
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <h3>📚 BookNest</h3>
+
+        <p>Your knowledge journey starts here.</p>
+
+        <p>© 2026 BookNest. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="librarian-reservations.js"></script>
+
+</body>
+
+</html>

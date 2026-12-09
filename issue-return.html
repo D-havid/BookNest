@@ -1,0 +1,319 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Issue & Return Books | BookNest</title>
+
+    <link rel="stylesheet" href="issue-return.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+
+        <div class="logo">
+            📚 BookNest
+        </div>
+
+        <nav>
+
+            <a href="index.html">Home</a>
+
+            <a href="librarian.html">Librarian Dashboard</a>
+
+            <a href="books.html">Books</a>
+
+            <a href="login.html">Logout</a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Page Header -->
+    <section class="page-header">
+
+        <h1>Issue & Return Books</h1>
+
+        <p>Manage book issuing and returning records.</p>
+
+    </section>
+
+
+    <!-- Main Container -->
+    <main class="container">
+
+
+        <!-- Summary Cards -->
+        <section class="summary-container">
+
+            <div class="summary-card">
+
+                <h3>Total Issued Books</h3>
+
+                <h2 id="totalIssued">0</h2>
+
+            </div>
+
+
+            <div class="summary-card">
+
+                <h3>Currently Issued</h3>
+
+                <h2 id="currentlyIssued">0</h2>
+
+            </div>
+
+
+            <div class="summary-card">
+
+                <h3>Returned Books</h3>
+
+                <h2 id="returnedBooks">0</h2>
+
+            </div>
+
+
+            <div class="summary-card">
+
+                <h3>Overdue Books</h3>
+
+                <h2 id="overdueBooks">0</h2>
+
+            </div>
+
+        </section>
+
+
+        <!-- Issue Book Form -->
+        <section class="form-section">
+
+            <div class="section-heading">
+
+                <h2>Issue a Book</h2>
+
+                <p>Enter member and book details to issue a book.</p>
+
+            </div>
+
+
+            <form id="issueForm">
+
+                <div class="form-grid">
+
+
+                    <!-- Member Name -->
+                    <div class="form-group">
+
+                        <label for="memberName">Member Name</label>
+
+                        <input
+                            type="text"
+                            id="memberName"
+                            name="memberName"
+                            placeholder="Enter member name"
+                            required
+                            maxlength="100"
+                        >
+
+                    </div>
+
+
+                    <!-- Member Email -->
+                    <div class="form-group">
+
+                        <label for="memberEmail">Member Email</label>
+
+                        <input
+                            type="email"
+                            id="memberEmail"
+                            name="memberEmail"
+                            placeholder="Enter member email"
+                            required
+                            maxlength="150"
+                        >
+
+                    </div>
+
+
+                    <!-- Book ID -->
+                    <div class="form-group">
+
+                        <label for="bookId">Book ID</label>
+
+                        <input
+                            type="text"
+                            id="bookId"
+                            name="bookId"
+                            placeholder="Enter Book ID (Example: BK101)"
+                            required
+                            maxlength="50"
+                        >
+
+                    </div>
+
+
+                    <!-- Issue Date -->
+                    <div class="form-group">
+
+                        <label for="issueDate">Issue Date</label>
+
+                        <input
+                            type="date"
+                            id="issueDate"
+                            name="issueDate"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- Due Date -->
+                    <div class="form-group">
+
+                        <label for="dueDate">Due Date</label>
+
+                        <input
+                            type="date"
+                            id="dueDate"
+                            name="dueDate"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- Submit Button -->
+                <button type="submit" class="issue-btn">
+
+                    Issue Book
+
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- Issued Books Table -->
+        <section class="table-section">
+
+            <div class="section-heading">
+
+                <h2>Book Issue Records</h2>
+
+                <p>View issued and returned books.</p>
+
+            </div>
+
+
+            <!-- Search and Refresh -->
+            <div class="search-container">
+
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Search by book ID, title, member name or email..."
+                    aria-label="Search issue records"
+                >
+
+                <button type="button" id="refreshBtn">
+
+                    ↻ Refresh
+
+                </button>
+
+            </div>
+
+
+            <!-- Table -->
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Book Details</th>
+
+                            <th>Member Details</th>
+
+                            <th>Issue Date</th>
+
+                            <th>Due Date</th>
+
+                            <th>Status</th>
+
+                            <th>Action</th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="issueTableBody">
+
+                        <tr>
+
+                            <td colspan="6" class="message-cell">
+
+                                Loading records...
+
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- Back Button -->
+        <div class="back-section">
+
+            <a href="librarian.html" class="back-btn">
+
+                ← Back to Librarian Dashboard
+
+            </a>
+
+        </div>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <h3>📚 BookNest</h3>
+
+        <p>Your knowledge journey starts here.</p>
+
+        <p>© 2026 BookNest. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="issue-return.js"></script>
+
+</body>
+
+</html>
